@@ -1,3 +1,5 @@
+from base_task import AcademicTask
+
 class Essay(AcademicTask):
     def __init__(self, title: str, max_points: int, minimum_words: int):
         super().__init__(title, max_points)
