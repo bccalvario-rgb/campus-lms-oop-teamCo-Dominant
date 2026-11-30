@@ -8,9 +8,9 @@ class StudentProfile:
     def add_points(self, points_earned: float):
         if points_earned < 0:
             raise ValueError("Cannot add negative points!")
-        if self.__total_score + points_earned > self.max_allowed_points:
+        if self.__total_score + points_earned > self.__max_allowed_points:
             raise ValueError(
-                f"Cannot exceed maximum allowed points ({self.max_allowed_points})!"
+                f"Cannot exceed maximum allowed points ({self.__max_allowed_points})!"
             )
         self.__total_score += points_earned
 
